@@ -2,7 +2,8 @@
 
 Research real UI design while you work. [Devault](https://devault.design) is a library of design references
 (screens from shipped websites and mobile apps, complete user flows, marketing emails, year-by-year redesigns and
-original interface concepts) and of ready-made design systems. This repository holds Devault's plugin for Claude.
+original interface concepts), of ready-made design systems, and of parts to build with: React components, gradients,
+ASCII art and icons. This repository holds Devault's plugin for Claude.
 
 ## Install
 
@@ -28,8 +29,8 @@ need a Devault account whose plan includes MCP access.
 ## What's inside
 
 - [`plugins/devault`](plugins/devault): the plugin. It connects Claude to Devault's MCP server at
-  `https://devault.design/api/mcp` (nine read-only tools) and adds three skills: `research-ui-patterns`,
-  `apply-design-system` and `get-started`.
+  `https://devault.design/api/mcp` (every tool only reads) and adds four skills: `research-ui-patterns`,
+  `apply-design-system`, `add-components-and-assets` and `get-started`.
 
 See the [plugin's README](plugins/devault/README.md) for what you can ask.
 
