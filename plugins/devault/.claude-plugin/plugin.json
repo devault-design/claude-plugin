@@ -1,7 +1,7 @@
 {
   "name": "devault",
   "displayName": "Devault",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Search and study real UI design references, analyze design patterns across shipped products, fetch ready-made design systems, and add Devault's React components, gradients, ASCII art and icons to the page you are building.",
   "author": {
     "name": "Devault",
@@ -25,7 +25,7 @@
     "icons",
     "mcp"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./logo.png",
   "documentationUrl": "https://devault.design/mcp",
   "supportUrl": "https://devault.design/support",
   "privacyPolicyUrl": "https://devault.design/privacy",
