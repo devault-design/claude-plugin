@@ -38,8 +38,16 @@ Design systems come in nine formats: DESIGN.md, Tailwind v4, CSS variables, shad
 variables, SwiftUI, Android XML and an image prompt.
 
 React components are for projects with React 19 and Tailwind CSS 4, and need no other package. For each one Claude gets
-a command that writes its files into your project in your own colors, an example, its props and its keyboard. Claude
-tells you what the command adds before running it.
+the code in your own colors, an example, its props and its keyboard, and writes the files into your project's
+`components/devault` folder.
+
+## What it runs and fetches
+
+- The plugin holds no scripts, no hooks and no local server. It connects to `https://devault.design/api/mcp`.
+- When you ask for a gradient, ASCII art, an animated gradient or an icon, Claude downloads that file from
+  `https://devault.design` with `curl` and saves it with your project's pictures.
+- The skills tell Claude to read what Devault's tools return and never to run it. A component's files are written by
+  Claude, and a command that comes back in an answer is left alone.
 
 ## Requirements
 
