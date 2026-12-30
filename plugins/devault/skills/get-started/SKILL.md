@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Introduce the Devault plugin and get a first result. Use when the user has just installed or connected Devault, asks what Devault can do here, or asks how to start.
+description: Introduce the Devault plugin and get a first result. Use when the user has just added or connected Devault, asks what Devault can do here, or asks how to start.
 ---
 
 Use this skill when the user is new to the Devault plugin or asks what it can do.
@@ -23,11 +23,11 @@ Use this skill when the user is new to the Devault plugin or asks what it can do
 What to know before the first call:
 
 - Devault works with the user's own Devault account. If the Devault tools are
-  not available yet, tell the user how to connect: on claude.ai, Claude Desktop
-  or Cowork, connect Devault on the plugin's Connectors tab; in Claude Code, run
-  `/mcp`, choose devault and sign in. If a tool reports that the account is not
-  connected, or that its plan does not include these tools, say so plainly and
-  stop. Do not suggest a way around it.
+  not available yet, tell the user how to connect: in the Claude apps and
+  Cowork, on the plugin's Connectors tab; in Claude Code, in its list of MCP
+  servers, where they choose devault and sign in. If a tool reports that the
+  account is not connected, or that its plan does not include these tools, say
+  so plainly and stop. Do not suggest a way around it.
 - Every tool only reads. Nothing here changes the user's account.
 - `search_screens` returns one page of results. To see different results,
   change the query or the filters; there is no next page.
@@ -35,7 +35,7 @@ What to know before the first call:
   only for the screens worth a closer look.
 - The images the tools return are for you to look at. The user does not see
   them. Describe what a screen shows and link it by its `url`, which opens the
-  screen on devault.design; do not say that a screen is shown above.
+  screen on Devault's website; do not say that a screen is shown above.
 
 Do not describe a screen you have not retrieved, and do not say that the
 companies shown endorse Devault or work with it.

@@ -7,16 +7,12 @@ gradients, ASCII art and icons.
 
 This plugin connects Claude to Devault's MCP server and adds four skills that teach Claude to use it well.
 
-## Install
+## Connecting it
 
-In Claude Code:
+Add Devault from Claude's plugin directory, then connect it:
 
-```
-/plugin install devault --marketplace devault-design/claude-plugin
-```
-
-On claude.ai, Claude Desktop and Cowork, install it from the plugin directory and connect Devault on the plugin's
-Connectors tab.
+- In the Claude apps and Cowork, on the plugin's Connectors tab.
+- In Claude Code, in the list of MCP servers: choose devault and sign in.
 
 ## What you can ask
 
@@ -31,23 +27,27 @@ Connectors tab.
 
 | | |
 |---|---|
-| **MCP server** | `https://devault.design/api/mcp`: read-only tools to search screens, analyze a pattern across the library, look at a screen closely, find similar screens, see what the library holds for a company, fetch design systems, and find React components, gradients, ASCII art and icons |
+| **MCP server** | Devault's own, with read-only tools to search screens, analyze a pattern across the library, look at a screen closely, find similar screens, see what the library holds for a company, fetch design systems, and find React components, gradients, ASCII art and icons |
 | **Skills** | `research-ui-patterns`, `apply-design-system`, `add-components-and-assets`, `get-started` |
 
-Design systems come in nine formats: DESIGN.md, Tailwind v4, CSS variables, shadcn/ui, W3C design tokens, Figma
-variables, SwiftUI, Android XML and an image prompt.
+Design systems come in nine formats: design-md (one Markdown document), Tailwind v4, CSS variables, shadcn/ui, W3C
+design tokens, Figma variables, SwiftUI, Android XML and an image prompt.
 
 React components are for projects with React 19 and Tailwind CSS 4, and need no other package. For each one Claude gets
 the code in your own colors, an example, its props and its keyboard, and writes the files into your project's
 `components/devault` folder.
 
-## What it runs and fetches
+## What it runs, sends and fetches
 
-- The plugin holds no scripts, no hooks and no local server. It connects to `https://devault.design/api/mcp`.
-- When you ask for a gradient, ASCII art, an animated gradient or an icon, Claude downloads that file from
-  `https://devault.design` with `curl` and saves it with your project's pictures.
+- The plugin itself runs nothing on your computer. It holds texts for Claude and the address of one service, Devault's
+  MCP server.
+- Claude sends that server what it is looking for: the words of a search and, for a component, your colors and the names
+  of the Devault files you already have. No tool asks for your code.
+- When you ask for a gradient, ASCII art, an animated gradient or an icon, Claude fetches that file from Devault's
+  website and saves it with your project's pictures.
 - The skills tell Claude to read what Devault's tools return and never to run it. A component's files are written by
-  Claude, and a command that comes back in an answer is left alone.
+  Claude, and a command that comes back in an answer is left alone. To check its work, Claude runs your project's own
+  type check or build.
 
 ## Requirements
 
@@ -60,14 +60,8 @@ Devault in your browser and approve the connection; you can revoke it at any tim
   with the permissions you give it.
 - A search returns one page of results, and the number of images is limited per day.
 - Screens are references for study and inspiration. The companies shown are not affiliated with Devault.
-- The React components and visual assets are for use in your own and your clients' work, as the
-  [terms](https://devault.design/terms) describe.
+- The React components and visual assets are for use in your own and your clients' work, as Devault's terms describe.
 
-## Links
-
-- Website: https://devault.design
-- Support: https://devault.design/support
-- Privacy: https://devault.design/privacy
-- Terms: https://devault.design/terms
+Devault's website, support page, privacy policy and terms are linked from the plugin's listing.
 
 Devault is a product of HYDRANODE LTD.
